@@ -1,4 +1,3 @@
-# ai-pm-os
 # AI-Native Product Management Operating System
 
 A structured framework for designing, evaluating, and building revenue-aligned AI systems.
