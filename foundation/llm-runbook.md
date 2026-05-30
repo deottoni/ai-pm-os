@@ -10,6 +10,15 @@ Every execution document follows this runbook.
 
 ---
 
+## How to Run This System
+
+1. Open Claude Code or Claude.ai
+2. Paste the Standard Prompt Wrapper below into a new conversation
+3. Paste the contents of the relevant execution document
+4. Paste your raw business context into the [INPUT] section
+
+---
+
 # Core Principle
 
 LLMs are used as structured analytical engines — not autocomplete tools.

@@ -52,6 +52,8 @@ Default flow:
 10. Technical-Options  
 11. Instrumentation-and-Monitoring  
 
+> Steps 1–7 are analysis. Steps 8–11 produce build artifacts (one-pager, PRD, technical options, instrumentation).
+
 Each document:
 
 - Uses structured placeholders  
@@ -64,7 +66,7 @@ Each document:
 
 ### /portfolio
 
-Generates structured, publish-ready case studies after execution.
+Generates structured, publish-ready case studies after execution. Includes worked examples in `/portfolio/examples/`.
 
 ---
 
@@ -112,29 +114,29 @@ This OS can be used for:
 
 ## About the Author
 
-AI-native Product Leader focused on revenue-generating AI systems, production-grade agent design, and escalation-first automation architecture.
+AI-native Product Leader with 10+ years across marketplaces and SaaS platforms. Focused on revenue-generating AI systems, production-grade agent design, and escalation-first automation architecture.
 
-10+ years of experience across marketplaces and SaaS platforms.
+This OS reflects real-world execution of revenue-aligned AI systems — not theoretical frameworks.
 
-Specialized in:
+---
 
-- AI agent architecture  
-- Voice and call-answering automation  
-- Customer experience AI systems  
-- Internal AI tooling  
-- International product expansion  
+## How to Use This System
 
-Operates at the intersection of:
+**Weekly cadence (active initiatives):**
 
-- AI system design  
-- Monetization strategy  
-- Escalation and trust architecture  
-- Cost and latency modeling  
-- Production-grade evaluation discipline  
+- Review Evaluation-Plan metrics
+- Update Instrumentation dashboards
+- Refine assumptions using real data
+- Update Case Study draft
 
-Uses AI daily as both:
+Target maintenance time: 1–2 hours per week.
 
-- A product operator  
-- A builder of AI-native products  
+---
 
-This operating system reflects real-world execution of revenue-aligned AI systems — not theoretical frameworks.
+**Non-Negotiables:**
+
+- No AI without evaluation criteria.
+- No automation without escalation logic.
+- No launch without cost estimate.
+- No problem statement without root-cause analysis.
+- No output without structured placeholders.

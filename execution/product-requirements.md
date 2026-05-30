@@ -202,6 +202,7 @@ FR2:
 - in_scope_features:
 - out_of_scope_items:
 - functional_requirements:
+- edge_cases:
 - escalation_logic:
 - non_functional_requirements:
 - observability_requirements:

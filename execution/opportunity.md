@@ -8,13 +8,14 @@
 
 This document evaluates prioritized problems and determines:
 
-- Whether they represent viable opportunities
-- Whether AI should be applied
+- Whether they represent viable opportunities worth building
 - What monetization model fits
 - What evaluation approach is required
 - What market positioning implications exist
 
 This document selects one primary initiative for system design.
+
+AI validation happens in the next step (ai-use-case-judge.md). This step answers: is this opportunity worth building?
 
 ---
 

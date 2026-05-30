@@ -99,10 +99,11 @@ Create a complete evaluation plan:
 6. Define kill criteria
 7. Define cost model and budgets
 8. Define latency targets and failure handling
-9. Define monitoring and alert thresholds
 
 Be explicit with metric definitions.
 Avoid generic metrics without measurement method.
+
+For monitoring implementation, see instrumentation-and-monitoring.md.
 
 ---
 
@@ -228,18 +229,6 @@ Define:
   - fallback response
   - escalation
   - retry strategy
-
----
-
-### Monitoring & Alerts (High-Level)
-
-Define:
-
-- Daily dashboard metrics:
-- Weekly review metrics:
-- Alert triggers:
-- Owner for alerts (role):
-- Escalation path for incidents:
 
 ---
 

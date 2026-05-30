@@ -225,3 +225,89 @@ If any are missing, the initiative is incomplete.
 AI systems are economic systems with probabilistic engines.
 
 Treat them accordingly.
+
+---
+
+# 11. UX Patterns for AI Systems
+
+AI changes interaction models.
+
+Key UX considerations:
+
+## Confidence Signaling
+
+Users should understand:
+- When the system is certain
+- When it is uncertain
+- When a human is involved
+
+## Human-in-the-Loop Design
+
+- Seamless handoff
+- Context preserved during escalation
+- No redundant user input
+
+## Error Recovery
+
+- Clear correction paths
+- Safe retry mechanisms
+- Explicit clarification prompts
+
+## Transparency vs Simplicity
+
+Balance:
+- Not overwhelming users
+- Not hiding system limitations
+
+---
+
+# 12. GTM Considerations for AI
+
+AI changes positioning and perception.
+
+Questions to consider:
+
+- Does AI reduce perceived risk?
+- Does it increase perceived risk?
+- Is AI a feature or the product?
+- Should AI be visible or invisible?
+
+## Pricing Implications
+
+- Per-interaction pricing?
+- Tiered automation levels?
+- Premium AI add-on?
+- Cost pass-through model?
+
+## Messaging Risk
+
+Overpromising AI capabilities damages trust.
+
+Under-explaining AI can reduce adoption.
+
+Position AI in terms of:
+- Outcome
+- Speed
+- Reliability
+- Measurable impact
+
+Not novelty.
+
+---
+
+# 13. Build vs Buy vs Hybrid
+
+Before designing a system, evaluate:
+
+- Third-party AI platforms
+- Internal orchestration
+- Hybrid approach
+
+Consider:
+
+- Vendor lock-in
+- Customization flexibility
+- Cost predictability
+- Long-term defensibility
+
+Do not default to custom builds unless justified.

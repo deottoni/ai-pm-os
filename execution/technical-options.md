@@ -92,7 +92,7 @@ Do not assume preferred vendors.
 
 ## 6. Instructions to LLM
 
-Generate 2–3 implementation approaches.
+Generate 2–3 implementation approaches derived from the specific constraints and use case context provided. Do not assume build/buy/hybrid is always the right framing — derive the relevant option categories from the initiative context (e.g., for a voice AI use case, options might be "Conversational AI Platform", "Custom LLM Orchestration", and "Hybrid with Human Escalation Layer").
 
 For each approach:
 
@@ -118,7 +118,7 @@ Be concrete and balanced.
 
 ---
 
-## Option 1 — Managed Platform / Vendor-Led
+## Option 1 — [Derived from initiative context]
 
 ### Description
 High-level architecture overview.
@@ -160,13 +160,13 @@ Define ideal conditions.
 
 ---
 
-## Option 2 — Hybrid (Vendor Model + Custom Orchestration)
+## Option 2 — [Derived from initiative context]
 
 (Same structure as above)
 
 ---
 
-## Option 3 — Fully Custom / In-House
+## Option 3 — [Derived from initiative context, if applicable]
 
 (Same structure as above)
 

@@ -96,14 +96,13 @@ Do not assume a specific analytics tool unless specified.
 Define a full instrumentation strategy including:
 
 1. Event taxonomy
-2. Metric definitions
-3. Dashboard structure
-4. Alert thresholds
-5. Ownership model
-6. Cost tracking method
-7. Confidence tracking method
-8. Escalation performance tracking
-9. Data retention & privacy boundaries
+2. Dashboard structure
+3. Alert thresholds
+4. Ownership model
+5. Cost tracking method
+6. Confidence tracking method
+7. Escalation performance tracking
+8. Data retention & privacy boundaries
 
 Be precise and implementation-ready.
 
@@ -139,36 +138,7 @@ Define each event with:
 
 ## Metric Definitions
 
-### Primary Success Metrics
-
-For each metric:
-
-- Metric name:
-- Formula:
-- Event sources:
-- Aggregation method:
-- Dashboard location:
-
----
-
-### Guardrail Metrics
-
-#### Trust Metrics
-- Escalation rate:
-- Repeated failure loop rate:
-- User correction rate:
-
-#### Quality Metrics
-- Error rate:
-- Hallucination proxy rate:
-- Tool failure rate:
-
-#### Economic Metrics
-- Cost per interaction:
-- Cost per successful outcome:
-- Monthly total AI spend:
-
-Define thresholds and alert levels.
+Use the success criteria and thresholds defined in evaluation-plan.md. This document covers implementation: event taxonomy, logging, dashboards, and alerting.
 
 ---
 
